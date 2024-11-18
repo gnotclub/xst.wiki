@@ -1,3 +1,5 @@
+XResources example:
+
 ```
 st.font: Monospace:pixelsize=26:antialias=true:autohint=true;
 st.font_fallback: Noto Color Emoji:pixelsize=20:color=true,Meslo LG S for Lcarsline:pixelsize=22,DejaVu Sans Mono:pixelsize=25
